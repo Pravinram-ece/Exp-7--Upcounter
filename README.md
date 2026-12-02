@@ -1,4 +1,4 @@
-<img width="1005" height="261" alt="image" src="https://github.com/user-attachments/assets/277ced9c-5edd-4825-9d38-daf280b40c24" /># Exp-7--Upcounter
+ /># Exp-7--Upcounter
 # Design and Verification of a 4-bit Synchronous Up-Counter
 ## Aim
 To design and verify a 4-bit Synchronous Up-Counter using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
